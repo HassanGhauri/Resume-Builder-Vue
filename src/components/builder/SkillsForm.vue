@@ -7,7 +7,7 @@
       <!-- Technical Skills -->
       <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-6">
         <h3 class="font-semibold text-lg mb-4 flex items-center text-gray-900 dark:text-white">
-          <span class="text-blue-600 mr-2">💻</span> Technical Skills
+          <i class="pi pi-desktop text-blue-600 mr-2" aria-hidden="true"></i> Technical Skills
         </h3>
         
         <div class="flex flex-wrap gap-2 mb-4">
@@ -17,8 +17,8 @@
             class="bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 px-3 py-1 rounded-full text-sm flex items-center"
           >
             {{ skill }}
-            <button @click="removeSkill('technical', index)" class="ml-2 text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300">
-              ×
+            <button @click="removeSkill('technical', index)" class="ml-2 text-blue-600 dark:text-blue-400 hover:text-blue-800 dark:hover:text-blue-300" :aria-label="`Remove ${skill}`">
+              <i class="pi pi-times" aria-hidden="true"></i>
             </button>
           </span>
         </div>
@@ -44,7 +44,7 @@
       <!-- Soft Skills -->
       <div class="border border-gray-200 dark:border-gray-700 rounded-lg p-6">
         <h3 class="font-semibold text-lg mb-4 flex items-center text-gray-900 dark:text-white">
-          <span class="text-green-600 mr-2">🤝</span> Soft Skills
+          <i class="pi pi-users text-green-600 mr-2" aria-hidden="true"></i> Soft Skills
         </h3>
         
         <div class="flex flex-wrap gap-2 mb-4">
@@ -54,8 +54,8 @@
             class="bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-300 px-3 py-1 rounded-full text-sm flex items-center"
           >
             {{ skill }}
-            <button @click="removeSkill('soft', index)" class="ml-2 text-green-600 dark:text-green-400 hover:text-green-800 dark:hover:text-green-300">
-              ×
+            <button @click="removeSkill('soft', index)" class="ml-2 text-green-600 dark:text-green-400 hover:text-green-800 dark:hover:text-green-300" :aria-label="`Remove ${skill}`">
+              <i class="pi pi-times" aria-hidden="true"></i>
             </button>
           </span>
         </div>
@@ -81,7 +81,7 @@
       <!-- Languages -->
       <div class="md:col-span-2 border border-gray-200 dark:border-gray-700 rounded-lg p-6">
         <h3 class="font-semibold text-lg mb-4 flex items-center text-gray-900 dark:text-white">
-          <span class="text-purple-600 mr-2">🌐</span> Languages
+          <i class="pi pi-globe text-purple-600 mr-2" aria-hidden="true"></i> Languages
         </h3>
         
         <div class="flex flex-wrap gap-2 mb-4">
@@ -91,8 +91,8 @@
             class="bg-purple-100 dark:bg-purple-900/30 text-purple-800 dark:text-purple-300 px-3 py-1 rounded-full text-sm flex items-center"
           >
             {{ lang }}
-            <button @click="removeSkill('languages', index)" class="ml-2 text-purple-600 dark:text-purple-400 hover:text-purple-800 dark:hover:text-purple-300">
-              ×
+            <button @click="removeSkill('languages', index)" class="ml-2 text-purple-600 dark:text-purple-400 hover:text-purple-800 dark:hover:text-purple-300" :aria-label="`Remove ${lang}`">
+              <i class="pi pi-times" aria-hidden="true"></i>
             </button>
           </span>
         </div>

@@ -27,7 +27,7 @@
                 {{ index + 1 }}
               </span>
               <span class="text-gray-700 dark:text-gray-300">{{ step }}</span>
-              <span v-if="index + 1 < store.currentStep" class="ml-auto">✅</span>
+              <i v-if="index + 1 < store.currentStep" class="pi pi-check ml-auto" aria-hidden="true"></i>
             </div>
           </div>
           
@@ -37,9 +37,7 @@
               class="flex items-center space-x-2 text-sm font-medium text-red-500 hover:text-red-700 dark:text-red-400 dark:hover:text-red-300 transition py-1"
               title="Clear all resume data"
             >
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
-              </svg>
+              <i class="pi pi-trash" aria-hidden="true"></i>
               <span>Clear Progress</span>
             </button>
 
@@ -88,14 +86,14 @@
               v-if="store.currentStep > 1"
               class="btn-secondary"
             >
-              ← Previous
+              <i class="pi pi-arrow-left mr-2" aria-hidden="true"></i> Previous
             </button>
             <button 
               @click="store.nextStep"
               v-if="store.currentStep < 6"
               class="btn-primary ml-auto"
             >
-              Next →
+              Next <i class="pi pi-arrow-right ml-2" aria-hidden="true"></i>
             </button>
             <router-link 
               v-if="store.currentStep === 6"
@@ -103,7 +101,7 @@
               @click="store.markPreviewed()"
               class="btn-primary ml-auto"
             >
-              Preview Resume 🎯
+              <i class="pi pi-eye mr-2" aria-hidden="true"></i> Preview Resume
             </router-link>
           </div>
         </div>

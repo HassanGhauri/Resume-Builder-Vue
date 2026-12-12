@@ -4,13 +4,13 @@
     <div class="flex justify-between items-center mb-6">
       <h2 class="text-2xl font-bold">Projects</h2>
       <button @click="addProject" class="btn-primary">
-        + Add Project
+        <i class="pi pi-plus mr-2" aria-hidden="true"></i> Add Project
       </button>
     </div>
 
     <!-- Empty State -->
     <div v-if="store.data.projects.length === 0" class="text-center py-12 bg-gray-50 rounded-lg">
-      <span class="text-6xl mb-4 block">🚀</span>
+      <i class="pi pi-code text-6xl mb-4 block text-indigo-600" aria-hidden="true"></i>
       <p class="text-gray-600">No projects added yet. Showcase your work by adding your projects.</p>
     </div>
 
@@ -18,10 +18,8 @@
     <div v-for="(project, index) in store.data.projects" :key="index" class="mb-6">
       <div class="border border-gray-200 rounded-lg p-6 relative hover:border-indigo-300 transition">
         <!-- Delete Button -->
-        <button @click="removeProject(index)" class="absolute top-3 right-3 text-red-500 hover:text-red-700 transition">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
-          </svg>
+        <button @click="removeProject(index)" class="absolute top-3 right-3 text-red-500 hover:text-red-700 transition" :aria-label="`Remove project ${index + 1}`">
+          <i class="pi pi-trash" aria-hidden="true"></i>
         </button>
 
         <h3 class="font-semibold text-lg mb-4">Project #{{ index + 1 }}</h3>
@@ -66,8 +64,8 @@
               class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm flex items-center"
             >
               {{ tech }}
-              <button @click="removeTechnology(index, tIndex)" class="ml-2 text-indigo-600 hover:text-indigo-800">
-                ×
+              <button @click="removeTechnology(index, tIndex)" class="ml-2 text-indigo-600 hover:text-indigo-800" :aria-label="`Remove ${tech}`">
+                <i class="pi pi-times" aria-hidden="true"></i>
               </button>
             </span>
           </div>

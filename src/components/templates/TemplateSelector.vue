@@ -20,7 +20,7 @@
           <div class="w-full h-full flex items-center justify-center bg-gradient-to-br" :class="template.previewGradient">
             <div class="text-center text-white p-4">
               <div class="w-16 h-16 bg-white/20 rounded-full mx-auto mb-3 flex items-center justify-center">
-                <span class="text-3xl">{{ template.icon }}</span>
+                <i :class="['text-3xl', template.icon]" aria-hidden="true"></i>
               </div>
               <h3 class="font-bold text-lg">{{ template.name }}</h3>
               <p class="text-white/80 text-sm mt-1">{{ template.description }}</p>
@@ -36,7 +36,7 @@
           <!-- Selected Badge -->
           <div v-if="store.activeTemplate === template.id" 
                class="absolute top-2 left-2 bg-indigo-600 text-white px-1.5 py-0.5 rounded-full text-[8px] font-semibold shadow-md z-10">
-            ✓ Selected
+            <i class="pi pi-check mr-1" aria-hidden="true"></i> Selected
           </div>
           
           <!-- Preview Button - Eye Icon -->
@@ -44,12 +44,9 @@
             @click.stop="previewTemplate(template.id)"
             class="absolute bottom-2 right-2 bg-white/90 dark:bg-gray-800/90 backdrop-blur-sm p-1.5 rounded-full shadow-md hover:bg-indigo-50 dark:hover:bg-indigo-900/30 transition z-10 group"
             title="Preview"
+            :aria-label="`Preview ${template.name} template`"
           >
-            <!-- Eye Icon -->
-            <svg class="w-4 h-4 text-gray-600 dark:text-gray-300 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-            </svg>
+            <i class="pi pi-eye w-4 h-4 text-gray-600 dark:text-gray-300 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition" aria-hidden="true"></i>
           </button>
         </div>
 
@@ -64,7 +61,7 @@
                 v-if="store.activeTemplate === template.id"
                 class="bg-indigo-600 text-white px-2.5 py-0.5 rounded-lg text-[10px] font-medium"
               >
-                ✓ Selected
+                <i class="pi pi-check mr-1" aria-hidden="true"></i> Selected
               </button>
               <button 
                 v-else
@@ -128,7 +125,8 @@
 
       <div class="mt-4 p-3 bg-indigo-50 dark:bg-indigo-900/20 rounded-lg">
         <p class="text-sm text-indigo-700 dark:text-indigo-300">
-          💡 Changes are saved automatically and will appear in your final resume preview.
+          <i class="pi pi-info-circle mr-1" aria-hidden="true"></i>
+          Changes are saved automatically and will appear in your final resume preview.
         </p>
       </div>
     </div>
@@ -155,9 +153,7 @@
                   class="p-1.5 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-500 dark:text-gray-300 transition"
                   title="Close"
                 >
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                  </svg>
+                  <i class="pi pi-times text-lg" aria-hidden="true"></i>
                 </button>
               </div>
             </div>
@@ -258,7 +254,7 @@ const templates = [
     id: 'modern',
     name: 'Modern',
     category: 'Professional',
-    icon: '💼',
+    icon: 'pi pi-briefcase',
     description: 'Clean and contemporary design',
     previewGradient: 'from-blue-500 to-indigo-600',
     tags: ['Popular', 'Clean'],
@@ -268,7 +264,7 @@ const templates = [
     id: 'classic',
     name: 'Classic',
     category: 'Traditional',
-    icon: '📄',
+    icon: 'pi pi-file',
     description: 'Timeless professional layout',
     previewGradient: 'from-gray-700 to-gray-900',
     tags: ['Formal', 'Elegant'],
@@ -278,7 +274,7 @@ const templates = [
     id: 'creative',
     name: 'Creative',
     category: 'Design',
-    icon: '🎨',
+    icon: 'pi pi-palette',
     description: 'Stand out with unique design',
     previewGradient: 'from-pink-500 to-purple-600',
     tags: ['Unique', 'Colorful'],
@@ -288,7 +284,7 @@ const templates = [
     id: 'minimal',
     name: 'Minimal',
     category: 'Clean',
-    icon: '✨',
+    icon: 'pi pi-minus-circle',
     description: 'Simple and focused layout',
     previewGradient: 'from-emerald-400 to-teal-500',
     tags: ['Simple', 'Elegant'],
@@ -298,7 +294,7 @@ const templates = [
     id: 'executive',
     name: 'Executive',
     category: 'Leadership',
-    icon: '👔',
+    icon: 'pi pi-id-card',
     description: 'Designed for senior roles',
     previewGradient: 'from-amber-700 to-orange-600',
     tags: ['Executive', 'Leadership'],
@@ -308,7 +304,7 @@ const templates = [
     id: 'tech',
     name: 'Tech',
     category: 'Modern',
-    icon: '⚡',
+    icon: 'pi pi-bolt',
     description: 'Perfect for developers',
     previewGradient: 'from-cyan-500 to-blue-600',
     tags: ['Tech', 'Developer'],

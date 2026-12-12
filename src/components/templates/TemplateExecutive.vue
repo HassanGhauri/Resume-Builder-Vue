@@ -16,8 +16,8 @@
             <span v-if="personal.location">• {{ personal.location }}</span>
           </div>
           <div class="flex flex-wrap gap-2 text-xs md:text-sm mt-1" :style="{ color: mutedTextColor }">
-            <span v-if="personal.linkedin" class="break-all">🔗 {{ personal.linkedin }}</span>
-            <span v-if="personal.portfolio" class="break-all">🌐 {{ personal.portfolio }}</span>
+            <span v-if="personal.linkedin" class="break-all"><i class="pi pi-linkedin mr-1" aria-hidden="true"></i>{{ personal.linkedin }}</span>
+            <span v-if="personal.portfolio" class="break-all"><i class="pi pi-globe mr-1" aria-hidden="true"></i>{{ personal.portfolio }}</span>
           </div>
         </div>
         

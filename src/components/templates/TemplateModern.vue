@@ -17,11 +17,11 @@
             Contact
           </h3>
           <div class="space-y-1 text-xs md:text-sm" :style="{ color: textColor }">
-            <p v-if="personal.email" class="break-all">📧 {{ personal.email }}</p>
-            <p v-if="personal.phone">📱 {{ personal.phone }}</p>
-            <p v-if="personal.location">📍 {{ personal.location }}</p>
-            <p v-if="personal.linkedin" class="break-all">🔗 {{ personal.linkedin }}</p>
-            <p v-if="personal.portfolio" class="break-all">🌐 {{ personal.portfolio }}</p>
+            <p v-if="personal.email" class="break-all"><i class="pi pi-envelope mr-1" aria-hidden="true"></i>{{ personal.email }}</p>
+            <p v-if="personal.phone"><i class="pi pi-phone mr-1" aria-hidden="true"></i>{{ personal.phone }}</p>
+            <p v-if="personal.location"><i class="pi pi-map-marker mr-1" aria-hidden="true"></i>{{ personal.location }}</p>
+            <p v-if="personal.linkedin" class="break-all"><i class="pi pi-linkedin mr-1" aria-hidden="true"></i>{{ personal.linkedin }}</p>
+            <p v-if="personal.portfolio" class="break-all"><i class="pi pi-globe mr-1" aria-hidden="true"></i>{{ personal.portfolio }}</p>
           </div>
         </div>
         
@@ -128,9 +128,9 @@
             <p class="text-xs mt-1" :style="{ color: primaryColor }">{{ project.technologies.join(', ') }}</p>
             <div v-if="project.link || project.github" class="flex gap-2 mt-1 text-xs">
               <a v-if="project.link" :href="project.link" target="_blank"
-                 class="hover:underline" :style="{ color: primaryColor }">🔗 Live Demo</a>
+                 class="hover:underline" :style="{ color: primaryColor }"><i class="pi pi-external-link mr-1" aria-hidden="true"></i>Live Demo</a>
               <a v-if="project.github" :href="project.github" target="_blank"
-                 class="hover:underline" :style="{ color: primaryColor }">💻 GitHub</a>
+                 class="hover:underline" :style="{ color: primaryColor }"><i class="pi pi-github mr-1" aria-hidden="true"></i>GitHub</a>
             </div>
           </div>
         </div>

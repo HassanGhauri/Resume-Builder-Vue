@@ -18,10 +18,10 @@
             Contact
           </h3>
           <div class="space-y-1 text-xs md:text-sm" :style="{ color: darkTextColor }">
-            <p v-if="personal.email" class="break-all">📧 {{ personal.email }}</p>
-            <p v-if="personal.phone">📱 {{ personal.phone }}</p>
-            <p v-if="personal.location">📍 {{ personal.location }}</p>
-            <p v-if="personal.linkedin" class="break-all">🔗 {{ personal.linkedin }}</p>
+            <p v-if="personal.email" class="break-all"><i class="pi pi-envelope mr-1" aria-hidden="true"></i>{{ personal.email }}</p>
+            <p v-if="personal.phone"><i class="pi pi-phone mr-1" aria-hidden="true"></i>{{ personal.phone }}</p>
+            <p v-if="personal.location"><i class="pi pi-map-marker mr-1" aria-hidden="true"></i>{{ personal.location }}</p>
+            <p v-if="personal.linkedin" class="break-all"><i class="pi pi-linkedin mr-1" aria-hidden="true"></i>{{ personal.linkedin }}</p>
           </div>
         </div>
         

@@ -25,8 +25,8 @@
           class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
           :aria-label="isDark ? 'Switch to light mode' : 'Switch to dark mode'"
         >
-          <span v-if="isDark" class="text-2xl">☀️</span>
-          <span v-else class="text-2xl">🌙</span>
+          <i v-if="isDark" class="pi pi-sun text-2xl" aria-hidden="true"></i>
+          <i v-else class="pi pi-moon text-2xl" aria-hidden="true"></i>
         </button>
       </div>
     </nav>

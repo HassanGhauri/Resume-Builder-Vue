@@ -3,11 +3,11 @@
   <div id="resume-content" :style="containerStyles">
     <!-- Loading State -->
     <div v-if="!hasData" class="text-center py-16" :style="{ backgroundColor: '#ffffff' }">
-      <span class="text-6xl mb-4 block">📄</span>
+      <i class="pi pi-file text-6xl mb-4 block text-indigo-600" aria-hidden="true"></i>
       <h3 class="text-xl font-semibold text-gray-700">No Resume Data</h3>
       <p class="text-gray-500 mt-2">Add your information to see the preview</p>
       <router-link to="/builder" class="btn-primary inline-block mt-4">
-        Add Information →
+        Add Information <i class="pi pi-arrow-right ml-2" aria-hidden="true"></i>
       </router-link>
     </div>
     

@@ -8,7 +8,7 @@
           ⬇️ Download Resume
         </button>
         <router-link to="/builder" class="btn-secondary">
-          ← Edit
+          <i class="pi pi-arrow-left mr-2" aria-hidden="true"></i> Edit
         </router-link>
       </div>
     </div>

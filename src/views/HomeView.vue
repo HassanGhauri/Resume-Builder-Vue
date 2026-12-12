@@ -20,17 +20,17 @@
 
     <div class="grid md:grid-cols-3 gap-6 mt-12">
       <div class="card text-center">
-        <div class="text-4xl mb-4">📝</div>
+        <i class="pi pi-file-edit block text-4xl mb-4 text-indigo-600" aria-hidden="true"></i>
         <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Easy to Use</h3>
         <p class="text-gray-600 dark:text-gray-400">Simple form-based interface with real-time preview</p>
       </div>
       <div class="card text-center">
-        <div class="text-4xl mb-4">🎨</div>
+        <i class="pi pi-palette block text-4xl mb-4 text-indigo-600" aria-hidden="true"></i>
         <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Multiple Templates</h3>
         <p class="text-gray-600 dark:text-gray-400">Choose from professional templates</p>
       </div>
       <div class="card text-center">
-        <div class="text-4xl mb-4">💾</div>
+        <i class="pi pi-save block text-4xl mb-4 text-indigo-600" aria-hidden="true"></i>
         <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Auto-Save</h3>
         <p class="text-gray-600 dark:text-gray-400">Your data is saved automatically</p>
       </div>
